@@ -1214,5 +1214,9 @@
   "ps5upload_v13.0.10.elf": {
     "download_count": 0,
     "deleted_at": "2026-11-30"
+  },
+  "ps5upload_v13.0.14.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-01"
   }
 }

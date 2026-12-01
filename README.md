@@ -7,7 +7,7 @@ This repository contains an automated mirror of useful payloads for the PlayStat
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **ps5upload** | `v13.0.14` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-11-30` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.0.14.elf) |
+| **ps5upload** | `v13.0.16` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-01` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.0.16.elf) |
 | **pldmgr** | `v0.6.5` | A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5. | `2026-11-30` | [Source](https://github.com/itsPLK/pldmgr/releases) | [Download](https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/pldmgr_v0.6.5.elf) |
 | **WebKit-Autoloader-Installer** | `v0.8.4` | Installs WebKit Autoloader on homescreen (FW 1.00-5.50 & 7.00-13.60) | `2026-11-23` | [Source](https://github.com/itsPLK/ps5-webkit-autoloader/releases) | [Download](https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/WebKit-Autoloader-Installer_v0.8.4.elf) |
 | **Orbit-Store** | `v1.9.7` | A modern, no-BS download manager for PS5. | `2026-11-23` | [Source](https://github.com/saawant12/orbit-store-ps5/releases) | [Download](https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/Orbit-Store_v1.9.7.elf) |
