@@ -1218,5 +1218,13 @@
   "ps5upload_v13.0.14.elf": {
     "download_count": 0,
     "deleted_at": "2026-12-01"
+  },
+  "onionHEN_nightly.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-02"
+  },
+  "ps5upload_v13.0.16.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-02"
   }
 }
