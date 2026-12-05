@@ -1242,5 +1242,17 @@
   "ps5upload_v13.1.1.elf": {
     "download_count": 0,
     "deleted_at": "2026-12-04"
+  },
+  "onionHEN_v1.0.0-beta2.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-05"
+  },
+  "pldmgr_v0.6.5.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-05"
+  },
+  "ps5upload_v13.1.2.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-05"
   }
 }
