@@ -1,27 +1,27 @@
 [
   {
     "name": "ps5upload",
-    "filename": "ps5upload_v13.1.11.elf",
-    "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.11.elf",
+    "filename": "ps5upload_v13.1.13.elf",
+    "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.13.elf",
     "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.11/ps5upload-13.1.11.elf",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.13/ps5upload-13.1.13.elf",
     "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
     "last_update": "2026-12-07",
-    "version": "v13.1.11",
+    "version": "v13.1.13",
     "category": "Networking & Servers",
-    "checksum": "b307046fce2688a8d81cf86d76e3034e421360aa706b305350103f517a5383ec"
+    "checksum": "03e8486fa9b3ad736d1553d0b5393f75dca20cdf9891d386fee8e773d7021e81"
   },
   {
     "name": "onionHEN",
-    "filename": "onionHEN_nightly-2026-12-07.elf",
-    "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_nightly-2026-12-07.elf",
+    "filename": "onionHEN_v1.0.0-beta3.elf",
+    "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v1.0.0-beta3.elf",
     "source": "https://github.com/aydencharles/onionHEN/releases",
-    "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-07/OnionHEN.elf",
+    "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta3/OnionHEN.elf",
     "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
-    "last_update": "2026-12-06",
-    "version": "nightly-2026-12-07",
+    "last_update": "2026-12-07",
+    "version": "v1.0.0-beta3",
     "category": "System & Jailbreak",
-    "checksum": "b0899f5979ee4dc3c59d84cd04c2bf5d71b7ef2f341963ad3451a41b850630d4"
+    "checksum": "a9c75ee700950cfc1ed29639b7a6200ae9b2c0c43e20c832f8f594c7e3b1f6d8"
   },
   {
     "name": "pldmgr",
