@@ -1,5 +1,17 @@
 [
   {
+    "name": "ps5upload",
+    "filename": "ps5upload_v13.1.24.elf",
+    "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.24.elf",
+    "source": "https://github.com/phantomptr/ps5upload/releases",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.24/ps5upload-13.1.24.elf",
+    "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
+    "last_update": "2026-12-10",
+    "version": "v13.1.24",
+    "category": "Networking & Servers",
+    "checksum": "4676a1d6d379c378d66117fe546ff2809e000e99a2c9099074fd3c5d416dbc5f"
+  },
+  {
     "name": "onionHEN",
     "filename": "onionHEN_v1.0.0-beta4.elf",
     "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v1.0.0-beta4.elf",
@@ -10,18 +22,6 @@
     "version": "v1.0.0-beta4",
     "category": "System & Jailbreak",
     "checksum": "3bc848afabb262ad35220dbe482bd5de16fbbf04c13369c1c5bfe1f3dffa68f0"
-  },
-  {
-    "name": "ps5upload",
-    "filename": "ps5upload_v13.1.20.elf",
-    "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.20.elf",
-    "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.20/ps5upload-13.1.20.elf",
-    "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-    "last_update": "2026-12-08",
-    "version": "v13.1.20",
-    "category": "Networking & Servers",
-    "checksum": "082574651a2e67444c0d45eb13d51d1c688d58545ca37a01ac71619fa8d1daea"
   },
   {
     "name": "WebKit-Autoloader-Installer",
