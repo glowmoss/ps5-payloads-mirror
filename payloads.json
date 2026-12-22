@@ -12,6 +12,19 @@
     "checksum": "b82f1dd7fdf88e2e8c79b74491d6b28fd95c1a468814cdcf2f31c5aab57f95bc"
   },
   {
+    "name": "ShadowMount+",
+    "filename": "ShadowMount+_1.7beta13.elf",
+    "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/ShadowMount+_1.7beta13.elf",
+    "source": "https://github.com/drakmor/ShadowMountPlus/releases",
+    "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta13/ShadowMountPlus_1.7beta13.zip",
+    "extract_file": "shadowmountplus.elf",
+    "description": "A fully automated, background 'Auto-Mounter' payload for Jailbroken PlayStation 5 consoles.",
+    "last_update": "2026-12-22",
+    "version": "1.7beta13",
+    "category": "Utilities & Tools",
+    "checksum": "726728b27aa1954e6bc1bf5a7559da0c5c7981abc890cb517c219700ceab37cb"
+  },
+  {
     "name": "onionHEN",
     "filename": "onionHEN_v1.0.0-beta9.elf",
     "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v1.0.0-beta9.elf",
@@ -82,19 +95,6 @@
     "version": "v0.28",
     "category": "Loaders",
     "checksum": "66968bae6159d8fb06125fcd43fb99cf64d6bfdf730c70f37a6f5d056ff63458"
-  },
-  {
-    "name": "ShadowMount+",
-    "filename": "ShadowMount+_1.7beta12.elf",
-    "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/ShadowMount+_1.7beta12.elf",
-    "source": "https://github.com/drakmor/ShadowMountPlus/releases",
-    "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/ShadowMountPlus_1.7beta12.zip",
-    "extract_file": "shadowmountplus.elf",
-    "description": "A fully automated, background 'Auto-Mounter' payload for Jailbroken PlayStation 5 consoles.",
-    "last_update": "2026-11-08",
-    "version": "1.7beta12",
-    "category": "Utilities & Tools",
-    "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd"
   },
   {
     "name": "CheatRunner",
