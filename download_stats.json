@@ -1406,5 +1406,13 @@
   "ps5upload_v13.1.55.elf": {
     "download_count": 0,
     "deleted_at": "2026-12-23"
+  },
+  "ShadowMount+_1.7beta13.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-23"
+  },
+  "ps5upload_v13.1.56.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-23"
   }
 }
