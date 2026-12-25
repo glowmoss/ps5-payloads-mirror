@@ -1422,5 +1422,13 @@
   "ps5upload_v14.0.0.elf": {
     "download_count": 0,
     "deleted_at": "2026-12-24"
+  },
+  "nanoDNS_0.4.elf": {
+    "download_count": 2,
+    "deleted_at": "2026-12-25"
+  },
+  "ps5upload_v14.0.1.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-25"
   }
 }
