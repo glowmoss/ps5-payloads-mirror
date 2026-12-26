@@ -7,7 +7,7 @@ This repository contains an automated mirror of useful payloads for the PlayStat
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **ps5upload** | `v14.0.3` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-25` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.3.elf) |
+| **ps5upload** | `v14.0.5` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-25` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.5.elf) |
 | **nanoDNS** | `0.4a` | Local DNS proxy server | `2026-12-24` | [Source](https://github.com/drakmor/nanoDNS/releases) | [Download](https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/nanoDNS_0.4a.elf) |
 | **ShadowMount+** | `1.17beta13b` | A fully automated, background 'Auto-Mounter' payload for Jailbroken PlayStation 5 consoles. | `2026-12-23` | [Source](https://github.com/drakmor/ShadowMountPlus/releases) | [Download](https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/ShadowMount+_1.17beta13b.elf) |
 | **onionHEN** | `v1.0.0-beta9` | A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN | `2026-12-17` | [Source](https://github.com/aydencharles/onionHEN/releases) | [Download](https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v1.0.0-beta9.elf) |
