@@ -169,14 +169,14 @@
     "checksum": "c850f1df6f2787824d6ddeeed69ce4144e00569b32135973401c2985cfb0345b"
   },
   {
-    "name": "kstuff-lite",
-    "filename": "kstuff-lite_v1.11.elf",
-    "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-lite_v1.11.elf",
-    "source": "https://github.com/EchoStretch/kstuff-lite/releases",
-    "source_direct": "https://github.com/EchoStretch/kstuff-lite/releases/download/v1.11/kstuff.elf",
-    "description": "Lite version of kstuff",
+    "name": "kstuff-ng",
+    "filename": "kstuff-14xx.elf",
+    "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-14xx.elf",
+    "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+    "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff-14xx.elf",
+    "description": "kstuff",
     "last_update": "2026-09-20",
-    "version": "v1.11",
+    "version": "v1.00",
     "category": "System & Jailbreak",
     "checksum": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779"
   },
