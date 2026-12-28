@@ -1466,5 +1466,13 @@
   "ps5upload_v14.0.13.elf": {
     "download_count": 0,
     "deleted_at": "2026-12-28"
+  },
+  "kstuff-lite_v1.11.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-28"
+  },
+  "Leonida.Enhanced.Edition_v3.2.0.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-28"
   }
 }

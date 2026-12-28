@@ -36,6 +36,18 @@
     "checksum": "a3afdfca31cf081b0ff9643d6f1944b264168854d8a22241ac92a454c801e14c"
   },
   {
+    "name": "kstuff-ng",
+    "filename": "kstuff-ng_v1.06.elf",
+    "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng_v1.06.elf",
+    "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+    "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff-14xx.elf",
+    "description": "kstuff",
+    "last_update": "2026-12-26",
+    "version": "v1.06",
+    "category": "System & Jailbreak",
+    "checksum": "4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002"
+  },
+  {
     "name": "nanoDNS",
     "filename": "nanoDNS_0.4a.elf",
     "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/nanoDNS_0.4a.elf",
@@ -167,18 +179,6 @@
     "version": "v2.10",
     "category": "Utilities & Tools",
     "checksum": "c850f1df6f2787824d6ddeeed69ce4144e00569b32135973401c2985cfb0345b"
-  },
-  {
-    "name": "kstuff-ng",
-    "filename": "kstuff-14xx.elf",
-    "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-14xx.elf",
-    "source": "https://github.com/EchoStretch/kstuff-ng/releases",
-    "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff-14xx.elf",
-    "description": "kstuff",
-    "last_update": "2026-09-20",
-    "version": "v1.00",
-    "category": "System & Jailbreak",
-    "checksum": "ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779"
   },
   {
     "name": "APR-Emu-Updater",
