@@ -10,6 +10,18 @@
     "version": "v0.18.2",
     "category": "Utilities & Tools",
     "checksum": "48876a10625637390b1a6cdb0849b97a67c363de1bb2de798b16b82f830c30f3"
+  },  
+  {
+    "name": "Leonida Enhanced Edition",
+    "filename": "leonida-ee.elf",
+    "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/leonida-ee.elf",
+    "source": "https://github.com/lowbit/leonida-enhanced-edition/releases",
+    "source_direct": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.2.0/leonida-ee.elf",
+    "description": "Web-based game cheat trainer",
+    "last_update": "2026-12-27",
+    "version": "v0",
+    "category": "Utilities & Tools",
+    "checksum": "48876a10625637390b1a6cdb0849b97a67c363de1bb2de798b16b82f830c30f3"
   },
   {
     "name": "ps5upload",
