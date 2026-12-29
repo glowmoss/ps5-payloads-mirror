@@ -25,15 +25,27 @@
   },
   {
     "name": "Leonida Enhanced Edition",
-    "filename": "Leonida Enhanced Edition_test-3.3.0-1.elf",
-    "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/Leonida Enhanced Edition_test-3.3.0-1.elf",
+    "filename": "Leonida Enhanced Edition_v3.3.0.elf",
+    "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/Leonida Enhanced Edition_v3.3.0.elf",
     "source": "https://github.com/lowbit/leonida-enhanced-edition/releases",
-    "source_direct": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/test-3.3.0-1/leonida-ee.elf",
+    "source_direct": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.3.0/leonida-ee.elf",
     "description": "Web-based game cheat trainer",
-    "last_update": "2026-12-28",
-    "version": "test-3.3.0-1",
+    "last_update": "2026-12-29",
+    "version": "v3.3.0",
     "category": "Utilities & Tools",
-    "checksum": "99f7c158141e11d40c02221c639c4ab7c5360296a8ade8a2829860b541f711f0"
+    "checksum": "2b5f722c35714040c2579df8f7e87d2df67335a590d17cfb5606489c7667d67c"
+  },
+  {
+    "name": "onionHEN",
+    "filename": "onionHEN_v1.1.0.elf",
+    "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v1.1.0.elf",
+    "source": "https://github.com/aydencharles/onionHEN/releases",
+    "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.1.0/OnionHEN.elf",
+    "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
+    "last_update": "2026-12-29",
+    "version": "v1.1.0",
+    "category": "System & Jailbreak",
+    "checksum": "a88f144b6b4b9c034ed54589be2193dcfa05c913f7391f5071ed78d5b5c36b67"
   },
   {
     "name": "pldmgr",
@@ -107,18 +119,6 @@
     "version": "1.17beta13b",
     "category": "Utilities & Tools",
     "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e"
-  },
-  {
-    "name": "onionHEN",
-    "filename": "onionHEN_v1.0.0-beta9.elf",
-    "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v1.0.0-beta9.elf",
-    "source": "https://github.com/aydencharles/onionHEN/releases",
-    "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta9/OnionHEN.elf",
-    "description": "A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN",
-    "last_update": "2026-12-17",
-    "version": "v1.0.0-beta9",
-    "category": "System & Jailbreak",
-    "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515"
   },
   {
     "name": "garlic-savemgr",
