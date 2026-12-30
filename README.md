@@ -7,7 +7,7 @@ This repository contains an automated mirror of useful payloads for the PlayStat
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **ps5upload** | `v14.0.17` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-29` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.17.elf) |
+| **ps5upload** | `v14.0.18` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-30` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.18.elf) |
 | **WebKit-Autoloader-Installer** | `v0.9.1` | Installs WebKit Autoloader on homescreen (FW 1.00-5.50 & 7.00-13.60) | `2026-12-29` | [Source](https://github.com/itsPLK/ps5-webkit-autoloader/releases) | [Download](https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/WebKit-Autoloader-Installer_v0.9.1.elf) |
 | **Leonida Enhanced Edition** | `v3.3.0` | Web-based game cheat trainer | `2026-12-29` | [Source](https://github.com/lowbit/leonida-enhanced-edition/releases) | [Download](https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/Leonida Enhanced Edition_v3.3.0.elf) |
 | **onionHEN** | `v1.1.0` | A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN | `2026-12-29` | [Source](https://github.com/aydencharles/onionHEN/releases) | [Download](https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v1.1.0.elf) |
