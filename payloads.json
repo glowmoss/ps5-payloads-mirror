@@ -12,6 +12,18 @@
     "checksum": "d9efdabdc67588c9b36e39859689a1963049617b3e25e66e797c536fe7b75b71"
   },
   {
+    "name": "Leonida Enhanced Edition",
+    "filename": "Leonida Enhanced Edition_v3.4.0.elf",
+    "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/Leonida Enhanced Edition_v3.4.0.elf",
+    "source": "https://github.com/lowbit/leonida-enhanced-edition/releases",
+    "source_direct": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.4.0/leonida-ee.elf",
+    "description": "Web-based game cheat trainer",
+    "last_update": "2026-12-30",
+    "version": "v3.4.0",
+    "category": "Utilities & Tools",
+    "checksum": "5994fbde04a2a5e1a50f6e4f4d50e375d262ebe34827c6572c6fc8f7f4e029d1"
+  },
+  {
     "name": "WebKit-Autoloader-Installer",
     "filename": "WebKit-Autoloader-Installer_v0.9.1.elf",
     "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/WebKit-Autoloader-Installer_v0.9.1.elf",
@@ -22,18 +34,6 @@
     "version": "v0.9.1",
     "category": "Loaders",
     "checksum": "ef36d77f5bc83fca3a580326c6cef74820b96321578d7d344ec246f858271904"
-  },
-  {
-    "name": "Leonida Enhanced Edition",
-    "filename": "Leonida Enhanced Edition_v3.3.0.elf",
-    "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/Leonida Enhanced Edition_v3.3.0.elf",
-    "source": "https://github.com/lowbit/leonida-enhanced-edition/releases",
-    "source_direct": "https://github.com/lowbit/leonida-enhanced-edition/releases/download/v3.3.0/leonida-ee.elf",
-    "description": "Web-based game cheat trainer",
-    "last_update": "2026-12-29",
-    "version": "v3.3.0",
-    "category": "Utilities & Tools",
-    "checksum": "2b5f722c35714040c2579df8f7e87d2df67335a590d17cfb5606489c7667d67c"
   },
   {
     "name": "onionHEN",
