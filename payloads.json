@@ -1,15 +1,27 @@
 [
   {
     "name": "ps5upload",
-    "filename": "ps5upload_v14.0.21.elf",
-    "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.21.elf",
+    "filename": "ps5upload_v14.0.22.elf",
+    "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.22.elf",
     "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.21/ps5upload-14.0.21.elf",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.22/ps5upload-14.0.22.elf",
     "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
     "last_update": "2026-12-31",
-    "version": "v14.0.21",
+    "version": "v14.0.22",
     "category": "Networking & Servers",
-    "checksum": "390b682c869a2cb849260e53b3c6bfdb977c2f93f4eb5e91f9ef0eb4f804b9f4"
+    "checksum": "f86e3c8f85964f105003bba343457b43890cb2ed99760a65c52ebf49049a49cb"
+  },
+  {
+    "name": "etaHEN",
+    "filename": "etaHEN_3.0B.elf",
+    "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/etaHEN_3.0B.elf",
+    "source": "https://github.com/etaHEN/etaHEN/releases",
+    "source_direct": "https://github.com/etaHEN/etaHEN/releases/download/3.0B/etaHEN-3.0B.elf",
+    "description": "AIO HEN payload",
+    "last_update": "2026-12-31",
+    "version": "3.0B",
+    "category": "System & Jailbreak",
+    "checksum": "30494fec48ce597016ee6b5dfb1d325d55aab5e0b93d0aa7d186a8a19923010d"
   },
   {
     "name": "Leonida Enhanced Edition",
@@ -238,17 +250,5 @@
     "version": "v20.09",
     "category": "System & Jailbreak",
     "checksum": ""
-  },
-  {
-    "name": "etaHEN",
-    "filename": "etaHEN_2.5B.bin",
-    "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/etaHEN_2.5B.bin",
-    "source": "https://github.com/etaHEN/etaHEN/releases",
-    "source_direct": "https://github.com/etaHEN/etaHEN/releases/download/2.5B/etaHEN-2.5B.bin",
-    "description": "AIO HEN payload",
-    "last_update": "2025-12-25",
-    "version": "2.5B",
-    "category": "System & Jailbreak",
-    "checksum": "4845cac45095361b8983b14d6690622183b0dcfbf6d7fda16e161aa91ff0531e"
   }
 ]

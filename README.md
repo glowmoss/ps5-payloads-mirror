@@ -7,7 +7,8 @@ This repository contains an automated mirror of useful payloads for the PlayStat
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **ps5upload** | `v14.0.21` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-31` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.21.elf) |
+| **ps5upload** | `v14.0.22` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-31` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.22.elf) |
+| **etaHEN** | `3.0B` | AIO HEN payload | `2026-12-31` | [Source](https://github.com/etaHEN/etaHEN/releases) | [Download](https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/etaHEN_3.0B.elf) |
 | **Leonida Enhanced Edition** | `v3.4.0` | Web-based game cheat trainer | `2026-12-30` | [Source](https://github.com/lowbit/leonida-enhanced-edition/releases) | [Download](https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/Leonida Enhanced Edition_v3.4.0.elf) |
 | **WebKit-Autoloader-Installer** | `v0.9.1` | Installs WebKit Autoloader on homescreen (FW 1.00-5.50 & 7.00-13.60) | `2026-12-29` | [Source](https://github.com/itsPLK/ps5-webkit-autoloader/releases) | [Download](https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/WebKit-Autoloader-Installer_v0.9.1.elf) |
 | **onionHEN** | `v1.1.0` | A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN | `2026-12-29` | [Source](https://github.com/aydencharles/onionHEN/releases) | [Download](https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v1.1.0.elf) |
@@ -27,7 +28,6 @@ This repository contains an automated mirror of useful payloads for the PlayStat
 | **Lapy-JB-Daemon** | `v1.2` | Standalone homebrew jailbreak daemon for PS5. Mimics etaHEN's jailbreak-on-demand API. | `2026-06-01` | [Source](https://github.com/itsPLK/PS5-Lapy-JB-Daemon/releases) | [Download](https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/Lapy-JB-Daemon_v1.2.elf) |
 | **BackPork** | `0.1` | Lets you sideload system libraries into PS5 games | `2026-04-30` | [Source](https://github.com/BestPig/BackPork/releases) | [Download](https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/BackPork_0.1.elf) |
 | **A53-Ppr-Install-11.40** | `v20.09` | Needed for FPKGs on 11.40 | `2026` | [Source](https://github.com/xEasy4Breezy/PS5-Super-PLDMGR-Auto-Updater/blob/main/Internal/payloads/beta/a53_ppr) | [Download](https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/a53_ppr_install_1140_20.09.elf) |
-| **etaHEN** | `2.5B` | AIO HEN payload | `2025-12-25` | [Source](https://github.com/etaHEN/etaHEN/releases) | [Download](https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/etaHEN_2.5B.bin) |
 <!-- PAYLOADS_END -->
 
 ## Support & Suggestions
