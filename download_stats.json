@@ -1514,5 +1514,13 @@
   "ps5upload_v14.0.18.elf": {
     "download_count": 0,
     "deleted_at": "2026-12-30"
+  },
+  "ps5upload_v14.0.20.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-31"
+  },
+  "Leonida.Enhanced.Edition_v3.4.0.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-31"
   }
 }
