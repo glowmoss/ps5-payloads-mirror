@@ -1,5 +1,29 @@
 [
   {
+    "name": "kstuff-ng",
+    "filename": "kstuff-ng_v1.07.elf",
+    "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng_v1.07.elf",
+    "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+    "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.07/kstuff.elf",
+    "description": "kstuff",
+    "last_update": "2027-01-02",
+    "version": "v1.07",
+    "category": "System & Jailbreak",
+    "checksum": "3b74121ed706cb3181c1ff5c0c4b2951016aa89f943f676c5e87a91bcacebe43"
+  },
+  {
+    "name": "ps5-app-dumper",
+    "filename": "ps5-app-dumper_v2.10.8.elf",
+    "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-app-dumper_v2.10.8.elf",
+    "source": "https://github.com/EchoStretch/ps5-app-dumper/releases",
+    "source_direct": "https://github.com/EchoStretch/ps5-app-dumper/releases/download/v2.10.8/ps5-app-dumper_v2.10.8.elf",
+    "description": "A small utility to dump PS5 application files from the console's pfsmnt to a connected USB storage device.",
+    "last_update": "2027-01-02",
+    "version": "v2.10.8",
+    "category": "Utilities & Tools",
+    "checksum": "4bd650cdce98e68ec16cd717513144574ce3d5a497269b0fbbcb6eb8629195e0"
+  },
+  {
     "name": "ps5upload",
     "filename": "ps5upload_v14.0.26.elf",
     "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.26.elf",
@@ -96,18 +120,6 @@
     "checksum": "48876a10625637390b1a6cdb0849b97a67c363de1bb2de798b16b82f830c30f3"
   },
   {
-    "name": "kstuff-ng",
-    "filename": "kstuff-ng_v1.06.elf",
-    "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng_v1.06.elf",
-    "source": "https://github.com/EchoStretch/kstuff-ng/releases",
-    "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff-14xx.elf",
-    "description": "kstuff",
-    "last_update": "2026-12-26",
-    "version": "v1.06",
-    "category": "System & Jailbreak",
-    "checksum": "4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002"
-  },
-  {
     "name": "nanoDNS",
     "filename": "nanoDNS_0.4a.elf",
     "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/nanoDNS_0.4a.elf",
@@ -179,18 +191,6 @@
     "version": "v1.11.0",
     "category": "Installer",
     "checksum": "32b69c2089bb545abfabd04d5827444698f9c4f1bc4915d72247cb781e8c23d9"
-  },
-  {
-    "name": "ps5-app-dumper",
-    "filename": "ps5-app-dumper_v2.10.elf",
-    "url": "https://github.com/glowmoss/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-app-dumper_v2.10.elf",
-    "source": "https://github.com/EchoStretch/ps5-app-dumper/releases",
-    "source_direct": "https://github.com/EchoStretch/ps5-app-dumper/releases/download/v2.10/ps5-app-dumper_v2.10.elf",
-    "description": "A small utility to dump PS5 application files from the console's pfsmnt to a connected USB storage device.",
-    "last_update": "2026-10-03",
-    "version": "v2.10",
-    "category": "Utilities & Tools",
-    "checksum": "c850f1df6f2787824d6ddeeed69ce4144e00569b32135973401c2985cfb0345b"
   },
   {
     "name": "APR-Emu-Updater",
